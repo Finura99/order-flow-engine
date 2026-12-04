@@ -59,6 +59,7 @@ public class TradingToolkitClient {
     }
     // Python returns a JSON array, which is deserialized
     // into an array of PositionResponse objects.
+    //working out next steps .... perhaps grpc -> kafka -> webosocket -> observability tools -> azure and a simple frontend
 
 
 }
